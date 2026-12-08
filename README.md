@@ -1,24 +1,48 @@
-<h1 align="center">Hi , I'm IBRAHIM CHALLAL</h1>
-<h3 align="center">A passionate Web site devloper</h3>
+## Building in public
 
-<p align="left"> ><img src="https://github-profile-trophy.vercel.app/?username=ibrahimchallal-sys" alt="ibrahimchallal-sys" /></a> </p>
-<center>
-  
+<div align="center">
 
-- 🔭 I’m currently working on **TOGETHER!**
+# ibrahim challal
 
-- 🌱 I’m currently learning **YOLLO,TYPESCRIPT**
+> Technical founder
 
-- 📫 How to reach me **i.challal9970@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ibrahim challal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ibrahim challal" height="30" width="40" /></a>
-<a href="https://dribbble.com/ibrahim challal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="ibrahim challal" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ibrahimchallal-sys"><img src="https://www.gitskins.com/api/section/hero?username=ibrahimchallal-sys&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212790343%3Fu%3D9d35fdc1946006455678144f0babda643e2fe3ba%26v%3D4" alt="ibrahimchallal-sys hero visual" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=ibrahimchallal-sys&show_icons=true&locale=en&layout=compact" alt="ibrahimchallal-sys" /></p>
-</center>
+## The point of view
+
+> Développeur FULLSTACK 
+
+- 📍 Based in **Maroc**
+- 🌐 [Website](https://portfolio-challal.vercel.app/home)
+- 👥 **1** followers · **0** following
+
+*Small, useful work over vague claims.*
+
+## Products and proof
+
+<table>
+<tr><td width="32%"><b><a href="https://github.com/ibrahimchallal-sys/presentation-quiz">presentation-quiz</a></b></td><td>A selected project from this GitHub profile.<br/><sub>JavaScript · 0 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/ibrahimchallal-sys/monim">monim</a></b></td><td>A selected project from this GitHub profile.<br/><sub>HTML · 0 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/ibrahimchallal-sys/RAG-GROQ">RAG-GROQ</a></b></td><td>A selected project from this GitHub profile.<br/><sub>JavaScript · 0 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/ibrahimchallal-sys/12-kool-pitch-deck">12-kool-pitch-deck</a></b></td><td>A selected project from this GitHub profile.<br/><sub>TypeScript · 0 stars</sub></td></tr>
+</table>
+
+## Momentum
+
+<table>
+<tr><td align="center"><b>10</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>61</b><br/><sub>contributions</sub></td></tr>
+</table>
+
+## Start a conversation
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=ibrahimchallal-sys&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212790343%3Fu%3D9d35fdc1946006455678144f0babda643e2fe3ba%26v%3D4" alt="ibrahimchallal-sys social visual" />
+</p>
+
+<a href="https://github.com/ibrahimchallal-sys">GitHub</a> · <a href="https://portfolio-challal.vercel.app/home">Website</a>
+
+<p align="center"><sub>ibrahim challal · Founder profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ibrahimchallal-sys">GitSkins</a></sub></p>
