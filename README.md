@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# ibrahim challal
+# IBRAHIM CHALLAL
 
 > Technical founder
 
